@@ -1,0 +1,22 @@
+# OS & editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Flutter / Dart
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/build/
+app/**/Generated.xcconfig
+app/**/ephemeral/
+
+# Firebase / secrets (adjust if you intentionally commit non-secret configs)
+app/android/app/google-services.json
+app/ios/Runner/GoogleService-Info.plist

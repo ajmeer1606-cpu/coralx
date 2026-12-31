@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="620" viewBox="0 0 1600 620">
+
+  <defs>
+    <radialGradient id="oceanBg" cx="34%" cy="24%" r="95%">
+      <stop offset="0%"  stop-color="#0F4A6B"/>
+      <stop offset="52%" stop-color="#083049"/>
+      <stop offset="100%" stop-color="#030E17"/>
+    </radialGradient>
+    <radialGradient id="oceanBgSplash" cx="50%" cy="26%" r="90%">
+      <stop offset="0%"  stop-color="#11547A"/>
+      <stop offset="45%" stop-color="#083049"/>
+      <stop offset="100%" stop-color="#030E17"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%"  stop-color="#2FE8D4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2FE8D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0.15">
+      <stop offset="0%"   stop-color="#12C9B4"/>
+      <stop offset="55%"  stop-color="#2FE8D4"/>
+      <stop offset="100%" stop-color="#8FF7E9"/>
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#FF9078"/>
+      <stop offset="100%" stop-color="#F4432E"/>
+    </linearGradient>
+    <linearGradient id="reefGrad" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%"   stop-color="#FF6A55"/>
+      <stop offset="48%"  stop-color="#FFA07E"/>
+      <stop offset="100%" stop-color="#2FE8D4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="620" fill="#F4EAD9"/>
+  <g transform="translate(90,60) scale(1.0)">
+    
+  <rect x="0" y="0" width="512" height="512" rx="118" fill="url(#oceanBg)"/>
+  <rect x="2" y="2" width="508" height="508" rx="116" fill="none"
+        stroke="#2FE8D4" stroke-opacity="0.16" stroke-width="3"/>
+  <ellipse cx="256" cy="232" rx="200" ry="185" fill="url(#glow)"/>
+
+  <!-- coral branch forming an open "C" -->
+  <g fill="none" stroke="url(#coralGrad)" stroke-linecap="round">
+    <path d="M 252.3 132.5 A 90 90 0 1 0 252.3 291.5" stroke-width="25"/>
+    <path d="M 252.3 132.5 L 286 104" stroke-width="14"/>
+    <path d="M 252.3 291.5 L 290 320" stroke-width="14"/>
+    <path d="M 152.1 143.1 L 124 114" stroke-width="11"/>
+    <path d="M 152.1 280.9 L 122 310" stroke-width="11"/>
+  </g>
+
+  <!-- turquoise ocean wave -->
+  <path d="M 62 356 C 138 288 212 286 280 336 C 336 376 404 378 452 320"
+        fill="none" stroke="url(#waveGrad)" stroke-width="26" stroke-linecap="round"/>
+
+  <!-- ten islands riding the wave -->
+  <g fill="url(#coralGrad)">
+    <circle cx="104" cy="314" r="8"/>
+    <circle cx="138" cy="300" r="7"/>
+    <circle cx="172" cy="294" r="8"/>
+    <circle cx="206" cy="298" r="7"/>
+    <circle cx="240" cy="310" r="8"/>
+    <circle cx="282" cy="332" r="7"/>
+    <circle cx="316" cy="346" r="8"/>
+    <circle cx="350" cy="348" r="7"/>
+    <circle cx="384" cy="338" r="8"/>
+    <circle cx="418" cy="318" r="7"/>
+  </g>
+
+  </g>
+  <text x="700" y="330" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="150" font-weight="700"
+        letter-spacing="2">
+    <tspan fill="#06202F">Coral</tspan><tspan fill="url(#reefGrad)">X</tspan>
+  </text>
+  <text x="706" y="412" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="34" font-weight="500"
+        letter-spacing="7" fill="#11547A">ONE OCEAN. TEN ISLANDS. ONE MARKETPLACE.</text>
+  <rect x="706" y="446" width="120" height="6" rx="3" fill="url(#reefGrad)"/>
+</svg>

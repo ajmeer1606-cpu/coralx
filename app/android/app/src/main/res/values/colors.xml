@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- CoralX palette: coralx/config/coralx-brand.json -->
+<resources>
+    <color name="coralx_abyss">#FF030E17</color>
+    <color name="coralx_deep_ocean">#FF06202F</color>
+    <color name="coralx_ocean">#FF0A3550</color>
+    <color name="coralx_ocean_light">#FF11547A</color>
+    <color name="coralx_turquoise">#FF16D8C3</color>
+    <color name="coralx_aqua">#FF2FE8D4</color>
+    <color name="coralx_aqua_light">#FF8FF7E9</color>
+    <color name="coralx_coral">#FFFF6A55</color>
+    <color name="coralx_coral_light">#FFFF9078</color>
+    <color name="coralx_coral_deep">#FFF4432E</color>
+    <color name="coralx_sand">#FFF4EAD9</color>
+    <color name="coralx_mist">#FF9FC4D4</color>
+    <color name="coralx_white">#FFFFFFFF</color>
+    <color name="ic_launcher_background">#FF030E17</color>
+</resources>

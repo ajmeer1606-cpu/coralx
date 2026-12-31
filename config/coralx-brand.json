@@ -1,0 +1,45 @@
+{
+  "brand": "CoralX",
+  "tagline": "One Ocean. Ten Islands. One Marketplace.",
+  "taglineDisplay": "ONE OCEAN. TEN ISLANDS. ONE MARKETPLACE.",
+  "project": {
+    "folder": "coralx",
+    "androidPackage": "com.coralx.app",
+    "firebaseProjectId": "coralx-lakshadweep"
+  },
+  "colors": {
+    "abyss": "#030E17",
+    "deepOcean": "#06202F",
+    "ocean": "#0A3550",
+    "oceanLight": "#11547A",
+    "turquoise": "#16D8C3",
+    "aqua": "#2FE8D4",
+    "aquaLight": "#8FF7E9",
+    "coral": "#FF6A55",
+    "coralLight": "#FF9078",
+    "coralDeep": "#F4432E",
+    "sand": "#F4EAD9",
+    "mist": "#9FC4D4",
+    "white": "#FFFFFF"
+  },
+  "gradients": {
+    "reef": ["#FF6A55", "#FFA07E", "#2FE8D4"],
+    "ocean": ["#11547A", "#083049", "#030E17"],
+    "wave": ["#12C9B4", "#2FE8D4", "#8FF7E9"]
+  },
+  "typography": {
+    "display": ["Poppins", "Montserrat", "Liberation Sans", "DejaVu Sans", "sans-serif"],
+    "interface": ["Inter", "Poppins", "Montserrat", "system-ui", "sans-serif"]
+  },
+  "assets": {
+    "primaryLogo": "assets/logo/coralx-logo-ai.png",
+    "darkLogoVector": "assets/logo/logo-lockup.svg",
+    "lightLogoVector": "assets/logo/logo-lockup-light.svg",
+    "emblemVector": "assets/logo/mark.svg",
+    "masterAppIcon": "assets/icon/coralx-app-icon-ai.png",
+    "adaptiveIconForegroundVector": "assets/icon/app-icon-foreground.svg",
+    "masterSplashArtwork": "assets/splash/coralx-splash-ai.png",
+    "portraitSplash": "assets/splash/coralx-splash-1080x1920.png",
+    "colorPalette": "assets/palette/color-palette.png"
+  }
+}

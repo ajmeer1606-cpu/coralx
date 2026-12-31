@@ -1,0 +1,56 @@
+name: coralx
+description: "CoralX — One Ocean. Ten Islands. One Marketplace."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  firebase_core: ">=3.0.0 <5.0.0"
+  firebase_auth: ">=5.0.0 <7.0.0"
+  cloud_firestore: ">=5.0.0 <7.0.0"
+  firebase_storage: ">=12.0.0 <14.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/branding/mark.png
+    - assets/branding/logo-lockup.png
+    - assets/branding/app-icon.png
+    - assets/branding/splash.webp
+    - assets/products/coconut-oil.jpg
+    - assets/products/sea-salt.jpg
+    - assets/products/coconut-soap.jpg
+    - assets/products/dried-tuna.jpg
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/poppins-v24-latin-regular.ttf
+        - asset: assets/fonts/poppins-v24-latin-500.ttf
+          weight: 500
+        - asset: assets/fonts/poppins-v24-latin-600.ttf
+          weight: 600
+        - asset: assets/fonts/poppins-v24-latin-700.ttf
+          weight: 700
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/inter-v21-latin-regular.ttf
+        - asset: assets/fonts/inter-v21-latin-500.ttf
+          weight: 500
+        - asset: assets/fonts/inter-v21-latin-600.ttf
+          weight: 600
+        - asset: assets/fonts/inter-v21-latin-700.ttf
+          weight: 700

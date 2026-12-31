@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CoralX" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/coralx_abyss</item>
+        <item name="android:colorAccent">@color/coralx_turquoise</item>
+        <item name="android:navigationBarColor">@color/coralx_abyss</item>
+        <item name="android:statusBarColor">@color/coralx_abyss</item>
+    </style>
+
+    <style name="NormalTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+
+    <!-- Android 12+ splash: CoralX icon on Abyss, then hand over to the theme. -->
+    <style name="Theme.CoralX.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/coralx_abyss</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.CoralX</item>
+    </style>
+</resources>

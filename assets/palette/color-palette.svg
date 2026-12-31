@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1240" viewBox="0 0 1600 1240">
+
+  <defs>
+    <radialGradient id="oceanBg" cx="34%" cy="24%" r="95%">
+      <stop offset="0%"  stop-color="#0F4A6B"/>
+      <stop offset="52%" stop-color="#083049"/>
+      <stop offset="100%" stop-color="#030E17"/>
+    </radialGradient>
+    <radialGradient id="oceanBgSplash" cx="50%" cy="26%" r="90%">
+      <stop offset="0%"  stop-color="#11547A"/>
+      <stop offset="45%" stop-color="#083049"/>
+      <stop offset="100%" stop-color="#030E17"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%"  stop-color="#2FE8D4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2FE8D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0.15">
+      <stop offset="0%"   stop-color="#12C9B4"/>
+      <stop offset="55%"  stop-color="#2FE8D4"/>
+      <stop offset="100%" stop-color="#8FF7E9"/>
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#FF9078"/>
+      <stop offset="100%" stop-color="#F4432E"/>
+    </linearGradient>
+    <linearGradient id="reefGrad" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%"   stop-color="#FF6A55"/>
+      <stop offset="48%"  stop-color="#FFA07E"/>
+      <stop offset="100%" stop-color="#2FE8D4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1240" fill="#030E17"/>
+  <text x="60" y="120" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="56" font-weight="700"
+        fill="#F4EAD9">CoralX <tspan fill="#2FE8D4">/ Color Palette</tspan></text>
+  <text x="62" y="168" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="26"
+        fill="#9FC4D4">Premium dark ocean · coral · turquoise</text>
+  
+  <rect x="60" y="210" width="340" height="180" rx="18" fill="#030E17"/>
+  <text x="60" y="446" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="30"
+        font-weight="600" fill="#F4EAD9">Abyss</text>
+  <text x="60" y="482" font-family="'DejaVu Sans Mono', monospace"
+        font-size="26" fill="#9FC4D4">#030E17</text>
+  <rect x="440" y="210" width="340" height="180" rx="18" fill="#06202F"/>
+  <text x="440" y="446" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="30"
+        font-weight="600" fill="#F4EAD9">Deep Ocean</text>
+  <text x="440" y="482" font-family="'DejaVu Sans Mono', monospace"
+        font-size="26" fill="#9FC4D4">#06202F</text>
+  <rect x="820" y="210" width="340" height="180" rx="18" fill="#0A3550"/>
+  <text x="820" y="446" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="30"
+        font-weight="600" fill="#F4EAD9">Ocean</text>
+  <text x="820" y="482" font-family="'DejaVu Sans Mono', monospace"
+        font-size="26" fill="#9FC4D4">#0A3550</text>
+  <rect x="1200" y="210" width="340" height="180" rx="18" fill="#11547A"/>
+  <text x="1200" y="446" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="30"
+        font-weight="600" fill="#F4EAD9">Ocean Light</text>
+  <text x="1200" y="482" font-family="'DejaVu Sans Mono', monospace"
+        font-size="26" fill="#030E17">#11547A</text>
+  <rect x="60" y="460" width="340" height="180" rx="18" fill="#16D8C3"/>
+  <text x="60" y="696" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="30"
+        font-weight="600" fill="#030E17">Turquoise</text>
+  <text x="60" y="732" font-family="'DejaVu Sans Mono', monospace"
+        font-size="26" fill="#06202F">#16D8C3</text>
+  <rect x="440" y="460" width="340" height="180" rx="18" fill="#2FE8D4"/>
+  <text x="440" y="696" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="30"
+        font-weight="600" fill="#030E17">Aqua</text>
+  <text x="440" y="732" font-family="'DejaVu Sans Mono', monospace"
+        font-size="26" fill="#06202F">#2FE8D4</text>
+  <rect x="820" y="460" width="340" height="180" rx="18" fill="#FF6A55"/>
+  <text x="820" y="696" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="30"
+        font-weight="600" fill="#030E17">Coral</text>
+  <text x="820" y="732" font-family="'DejaVu Sans Mono', monospace"
+        font-size="26" fill="#06202F">#FF6A55</text>
+  <rect x="1200" y="460" width="340" height="180" rx="18" fill="#FF9078"/>
+  <text x="1200" y="696" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="30"
+        font-weight="600" fill="#030E17">Coral Light</text>
+  <text x="1200" y="732" font-family="'DejaVu Sans Mono', monospace"
+        font-size="26" fill="#06202F">#FF9078</text>
+  <rect x="60" y="710" width="340" height="180" rx="18" fill="#F4432E"/>
+  <text x="60" y="946" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="30"
+        font-weight="600" fill="#F4EAD9">Coral Deep</text>
+  <text x="60" y="982" font-family="'DejaVu Sans Mono', monospace"
+        font-size="26" fill="#030E17">#F4432E</text>
+  <rect x="440" y="710" width="340" height="180" rx="18" fill="#F4EAD9"/>
+  <text x="440" y="946" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="30"
+        font-weight="600" fill="#06202F">Sand</text>
+  <text x="440" y="982" font-family="'DejaVu Sans Mono', monospace"
+        font-size="26" fill="#0A3550">#F4EAD9</text>
+  <rect x="820" y="710" width="340" height="180" rx="18" fill="#9FC4D4"/>
+  <text x="820" y="946" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="30"
+        font-weight="600" fill="#030E17">Mist</text>
+  <text x="820" y="982" font-family="'DejaVu Sans Mono', monospace"
+        font-size="26" fill="#06202F">#9FC4D4</text>
+  <rect x="1200" y="710" width="340" height="180" rx="18" fill="#FFFFFF"/>
+  <text x="1200" y="946" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="30"
+        font-weight="600" fill="#06202F">White</text>
+  <text x="1200" y="982" font-family="'DejaVu Sans Mono', monospace"
+        font-size="26" fill="#0A3550">#FFFFFF</text>
+  <rect x="60" y="1030" width="550" height="130" rx="18" fill="url(#reefGrad)"/>
+  <text x="84" y="1088" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="28" font-weight="600"
+        fill="#030E17">Reef Gradient</text>
+  <text x="84" y="1124" font-family="'DejaVu Sans Mono', monospace" font-size="22"
+        fill="#06202F">#FF6A55 → #FFA07E → #2FE8D4</text>
+  <rect x="640" y="1030" width="550" height="130" rx="18" fill="url(#oceanBg)"/>
+  <text x="664" y="1088" font-family="Poppins, Montserrat, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="28" font-weight="600"
+        fill="#F4EAD9">Ocean Gradient</text>
+  <text x="664" y="1124" font-family="'DejaVu Sans Mono', monospace" font-size="22"
+        fill="#9FC4D4">#11547A → #083049 → #030E17</text>
+</svg>
