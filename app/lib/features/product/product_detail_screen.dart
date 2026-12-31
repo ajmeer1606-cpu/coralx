@@ -46,7 +46,7 @@ class ProductDetailScreen extends StatelessWidget {
               child: Image.asset(
                 product.imageAsset,
                 fit: BoxFit.cover,
-                errorBuilder: (_, _, _) => const ColoredBox(
+                errorBuilder: (context, error, stackTrace) => const ColoredBox(
                   color: BrandColors.ocean,
                   child: Icon(Icons.waves, color: BrandColors.aqua, size: 64),
                 ),

@@ -44,7 +44,7 @@ class CartScreen extends StatelessWidget {
                                   width: 64,
                                   height: 64,
                                   fit: BoxFit.cover,
-                                  errorBuilder: (_, _, _) => const ColoredBox(
+                                  errorBuilder: (context, error, stackTrace) => const ColoredBox(
                                     color: BrandColors.ocean,
                                     child: SizedBox(
                                       width: 64,
