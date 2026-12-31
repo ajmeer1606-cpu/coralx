@@ -9,13 +9,15 @@ import '../models/app_user.dart';
 /// `coralx-lakshadweep` project. In demo mode it keeps a local profile so the
 /// account and checkout flows can be exercised without a backend.
 class AuthService {
-  AuthService({FirebaseAuth? auth}) : _auth = auth ?? FirebaseAuth.instance;
+  AuthService({FirebaseAuth? auth}) : _auth = auth;
 
-  final FirebaseAuth _auth;
+  final FirebaseAuth? _auth;
+
+  FirebaseAuth get _authInstance => _auth ?? FirebaseAuth.instance;
 
   AppUser? get currentUser {
     if (!FirebaseBootstrap.isReady) return null;
-    final user = _auth.currentUser;
+    final user = _authInstance.currentUser;
     if (user == null) return null;
     return AppUser(
       uid: user.uid,
@@ -32,7 +34,7 @@ class AuthService {
         email: email,
       );
     }
-    final cred = await _auth.signInWithEmailAndPassword(
+    final cred = await _authInstance.signInWithEmailAndPassword(
       email: email.trim(),
       password: password,
     );
@@ -52,7 +54,7 @@ class AuthService {
         email: email,
       );
     }
-    final cred = await _auth.createUserWithEmailAndPassword(
+    final cred = await _authInstance.createUserWithEmailAndPassword(
       email: email.trim(),
       password: password,
     );
@@ -61,6 +63,6 @@ class AuthService {
   }
 
   Future<void> signOut() async {
-    if (FirebaseBootstrap.isReady) await _auth.signOut();
+    if (FirebaseBootstrap.isReady) await _authInstance.signOut();
   }
 }
